@@ -69,14 +69,13 @@ figcaption span { display: block; font-size: 1.0625rem; line-height: 1.35; color
 .selected li:nth-child(even) { background: var(--tint); }
 .thumb img { width: 100%; border: 1px solid var(--rule); border-radius: 3px; }
 h3 { font-size: 1.125rem; line-height: 1.3; text-wrap: pretty; }
+h3 a { text-decoration-color: transparent; }
+h3 a:hover { text-decoration-color: currentColor; }
 .selected p, .papers p { font-size: 1.0625rem; line-height: 1.4; }
 .authors { color: var(--muted); }
 .authors b { color: var(--text); }
-.authors b, .authors span, .links a { white-space: nowrap; }
+.authors b, .authors span { white-space: nowrap; }
 .honour { color: var(--crimson); }
-.selected .links { display: block; }
-.papers .links { margin-left: .4rem; }
-
 .papers li { padding: .4rem 0; }
 .papers h3 { font-weight: 400; }
 .papers li:target, .selected li:target { background: var(--tint); box-shadow: 0 0 0 .4rem var(--tint); }
@@ -94,7 +93,6 @@ footer { padding: 1.6rem 1.5rem 2.4rem; text-align: center; font-size: 1rem; col
 
 @media (max-width: 46rem) {
   nav div { gap: 0 .5rem; justify-content: space-between; padding: .6rem 1.25rem; font-size: 1rem; }
-  .papers .links { display: block; margin: 0; }
   nav .home { display: none; }
   main { padding: 0 1.25rem; }
   header { display: flex; flex-direction: column; align-items: center; padding-top: 1.6rem; }
