@@ -97,6 +97,6 @@ function reveal() {
 addEventListener('hashchange', reveal);
 reveal();
 </script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5dbaf801200c4a428328782c837a450d"}'></script>
+<script>addEventListener('load', () => { const s = document.createElement('script'); s.type = 'module'; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.dataset.cfBeacon = '{"token": "5dbaf801200c4a428328782c837a450d"}'; document.body.append(s); });</script>
 </body>
 </html>
